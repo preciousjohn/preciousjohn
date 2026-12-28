@@ -1,4 +1,4 @@
-### hi i'm precious 🤍 
+### hi I'm precious inyang 🤍 
 aka: pgirl!
 
 I build for physical and digital interfaces.
