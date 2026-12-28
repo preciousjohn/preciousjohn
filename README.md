@@ -12,4 +12,8 @@ LinkedIn: https://www.linkedin.com/in/preciousjinyang <br/>
 X: https://twitter.com/precioussjohn <br/>
 IG: https://www.instagram.com/pgirldesigns 
 
-<img src="./garden-footer.gif" width="100%" alt="A garden of ASCII flowers slowly blooming and swaying">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./garden-footer.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./garden-light.gif">
+  <img src="./garden-light.gif" width="100%" alt="A garden of ASCII flowers slowly blooming and swaying">
+</picture>
