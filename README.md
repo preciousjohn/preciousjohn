@@ -7,8 +7,9 @@ I build for physical and digital interfaces.
 currently building... [dijo-ar-view](https://github.com/preciousjohn/dijo-ar-view) or making art
 <!-- project:end -->
 
-**around the web**
-
-[LinkedIn](https://www.linkedin.com/in/preciousjinyang) · [X](https://twitter.com/precioussjohn) · [IG](https://www.instagram.com/pgirldesigns) 
+**around the web**: <br/>
+LinkedIn: https://www.linkedin.com/in/preciousjinyang <br/>
+X: https://twitter.com/precioussjohn <br/>
+IG: https://www.instagram.com/pgirldesigns 
 
 <img src="./garden-footer.gif" width="100%" alt="A garden of ASCII flowers slowly blooming and swaying">
