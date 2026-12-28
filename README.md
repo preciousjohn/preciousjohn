@@ -2,7 +2,9 @@
 
 I build for physical and digital interfaces.
 
-currently building... or making art
+<!-- project:start -->
+currently building... [dijo-ar-view](https://github.com/preciousjohn/dijo-ar-view) or making art
+<!-- project:end -->
 
 **around the web**
 

@@ -1,0 +1,51 @@
+name: Refresh current project
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - name: Feature the latest public project
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64, json, os, re, subprocess
+          repo = os.environ['GITHUB_REPOSITORY']
+          owner = repo.split('/')[0]
+          def api(path, data=None):
+              args = ['gh', 'api', path]
+              if data:
+                  args += ['--method', 'PUT', '--input', '-']
+              return json.loads(subprocess.check_output(args, input=json.dumps(data).encode() if data else None))
+          page = 1
+          while True:
+              projects = api(f'users/{owner}/repos?type=owner&sort=pushed&direction=desc&per_page=100&page={page}')
+              if not projects:
+                  print('No eligible project')
+                  raise SystemExit
+              project = next((p for p in projects if p['visibility']=='public' and not
+                  (p['archived'] or p['fork'] or p['disabled'] or p['full_name'].lower()==repo.lower())
+                  and p['pushed_at'] and p['size'] > 0), None)
+              if project:
+                  break
+              page += 1
+          name = project['name']
+          assert re.fullmatch(r'[a-zA-Z0-9_.-]+',name)
+          path = f'repos/{repo}/contents/README.md'
+          readme = api(path)
+          text = base64.b64decode(readme['content']).decode()
+          entry = f'currently building... [{name}](https://github.com/{owner}/{name}) or making art'
+          print(entry)
+          before, after = '<!-- project:start -->', '<!-- project:end -->'
+          assert text.count(before)==text.count(after)==1
+          head, tail = text.split(before)
+          updated = head + before + '\n' + entry + '\n' + after + tail.split(after)[1]
+          if updated != text:
+              api(path, dict(message='Refresh current project', sha=readme['sha'],
+                  content=base64.b64encode(updated.encode()).decode(), branch='main'))
