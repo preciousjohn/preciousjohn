@@ -1,4 +1,5 @@
-### hi i'm precious 🤍 aka: pgirl!
+### hi i'm precious 🤍 
+aka: pgirl!
 
 I build for physical and digital interfaces.
 
@@ -8,6 +9,6 @@ currently building... [dijo-ar-view](https://github.com/preciousjohn/dijo-ar-vie
 
 **around the web**
 
-[LinkedIn](https://www.linkedin.com/in/preciousjohn) · [X](https://twitter.com/precioussjohn)
+[LinkedIn](https://www.linkedin.com/in/preciousjinyang) · [X](https://twitter.com/precioussjohn) · [IG](https://www.instagram.com/pgirldesigns) 
 
 <img src="./garden-footer.gif" width="100%" alt="A garden of ASCII flowers slowly blooming and swaying">
