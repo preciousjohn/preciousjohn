@@ -1,7 +1,7 @@
 ### hi I'm precious inyang 🤍 
 aka: pgirl!
 
-I build for physical and digital interfaces.
+I design/code for physical and digital interfaces.
 
 <!-- project:start -->
 currently building... [dijo-ar-view](https://github.com/preciousjohn/dijo-ar-view) or making art
